@@ -69,7 +69,7 @@ Three steps to begin:
 
 1. **Read [`ADOPTION.md`](ADOPTION.md), Stage 0.** It tells you what to take on day one.
    It also tells you what to leave alone for now.
-2. **Read [`LESSONS.md`](LESSONS.md).** It has ten short lessons. Most have the story of
+2. **Read [`LESSONS.md`](LESSONS.md).** It has twelve short lessons. Most have the story of
    the mistake that taught them.
 3. **Copy the rules you want** from [`process/ops-doctrine.md`](process/ops-doctrine.md)
    into your agent's instruction file. In Claude Code that file is `CLAUDE.md`. Many other

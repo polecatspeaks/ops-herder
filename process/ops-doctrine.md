@@ -96,6 +96,14 @@ talks itself out of.
   fix creates its own new surface. A delta pass that skips this can reintroduce the exact
   defect class it was fixing.
 
+**Every second look lands a verdict record.** One record per look, on the investigation's
+ticket, posted when the verdict arrives. The reviewer writes it as the last thing in its
+verdict; the investigator posts it unchanged, because the investigator is the party under
+review. It names both models, the verdict, the count of findings, and for each finding what
+was run or opened and what it showed. A finding later shown wrong is recorded as
+`withdrawn`, with what showed it. Raw evidence that is short is pasted in, not pointed at:
+scratch files get cleared. Scar: [lesson 12](../LESSONS.md).
+
 ## Verify at the primary source, never a convenience field
 
 A field that looks like the answer and is cheap to read is not the same as the field that is

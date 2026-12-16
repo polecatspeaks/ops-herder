@@ -203,3 +203,18 @@ reviewer would have caught it is unknown. What is known: the author had read tha
 missed the line.*
 
 **The tell:** the reviewer's report agrees with the author in the author's own words.
+
+## 12. A second look that is not recorded when it lands cannot be counted later
+
+Write down every second look where the investigation is tracked, in a fixed shape, when
+the verdict arrives. The reviewer writes it; the investigator posts it unchanged.
+
+*Scar: asked how often its binding second looks had been right, a shop could not say. The
+verdicts were spread over documents, commit messages, tickets and chat. Rebuilt by hand,
+the record showed proof for about 72% of rejections where the review text had been kept,
+and about 5% where it had not. No rejection was recorded as wrong, because there had never
+been a place to record one. This is lesson 3 turned on ourselves: the claim "our reviews
+are right" had no instrument.*
+
+A cited cause needs its evidence in the same breath (lesson 7). So does a verdict about
+that cause: what the reviewer ran or opened, what it showed, and who made the proof.
