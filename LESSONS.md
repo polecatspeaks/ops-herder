@@ -175,3 +175,31 @@ was a three-way fork (yes, no, unknown), with "unknown" parked for revisiting. T
 caught that the parked branch was polling in disguise ("alert fatigue by another name") and
 collapsed it into the phase gate. Worth recording as its own lesson: **a "we'll revisit it"
 list is a review cadence nobody signed up for.** Make the revisit event-driven or don't make it.
+
+## 11. The second look goes to a different model, and the cheap one is often enough
+
+A fresh-context reviewer has none of the author's history. If it is the same model, it still
+has the author's habits of reading. For a claim about WHY something happened, nothing
+executable settles the question, so the reviewer's independence is all there is.
+
+- **Send the second look on a cause, a scope or a severity to a different model** than the
+  one that wrote the claim.
+- **Pick the cheapest model that does the job well.** Reading twelve files and reporting what
+  each one does is not a job for the strongest tier.
+- **Hand the claim over as a claim to attack,** and say that "the claim is wrong" is a
+  success outcome (lesson 1 still applies: a check by the author is not a review).
+- **Record both models and the catch.** One catch is evidence, not proof, that the pairing
+  was the reason. The record is how you find out.
+
+*Scar: a platform upgrade changed when background services start. The session running the
+investigation read two files and told the owner, and wrote on the ticket, that on the old
+version one service always started before another, and that the upgrade had opened a gap
+between them. Before anything was built on that, a cheaper, different model was sent to read
+every such service with the claim stated as a claim. It found the first statement of the
+"earlier" service was a yield: on the old version the order had been the reverse of what the
+author said, and no gap had existed. The size of the risk came out smaller, the planned fix
+changed, and the author's sentence had to be corrected in four places. Whether a same-model
+reviewer would have caught it is unknown. What is known: the author had read that file and
+missed the line.*
+
+**The tell:** the reviewer's report agrees with the author in the author's own words.

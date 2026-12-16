@@ -78,6 +78,14 @@ to hunt, and treat its verdict as binding - not something the authoring session 
 talks itself out of.
 
 - Any Major-equivalent finding is a REJECT. Disclosed-but-wrong does not clear review.
+- **Name the model on every dispatch, and pick the cheapest one that does that job well.**
+  Gathering evidence and reading code is rarely a job for the strongest tier.
+- **A second look at a root cause, a scope or a severity goes to a different model than the
+  one that wrote it.** Fresh context removes the shared history. A different model also
+  removes some of the shared blind spots. Nothing executable settles a cause, so this is
+  where the pairing earns its cost. For a one-line fact check, the model is the operator's call.
+- **Record the author's model, the reviewer's model and what was caught** with the verdict,
+  so the pairing can be judged on evidence (lesson 11).
 - Say an APPROVE is available, or the reviewer ratchets toward manufacturing findings.
 - Standing failure class for every brief: **a status or outcome claim must be backed by a breakdown of that status**
   (for example, grouped by HTTP status code), never by two series having equal counts. Equal counts are not the same
